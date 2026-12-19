@@ -31,11 +31,25 @@ class Solution {
     }
     public List<List<Integer>> levelOrder(TreeNode root) {
         List<List<Integer>> ans = new ArrayList<>();
-        if(root==null) return ans;
-        int h=height(root)+1;
-        for(int i=1;i<=h;i++){
+        // if(root==null) return ans;
+        // int h=height(root)+1;
+        // for(int i=1;i<=h;i++){
+        //     List<Integer> arr = new ArrayList<>();
+        //     nthlevel(root,i,arr);
+        //     ans.add(arr);
+        // }
+        // by using queue
+        Queue<TreeNode> q= new LinkedList<>();
+        if(root!=null ) q.add(root);
+        while(q.size()>0){
             List<Integer> arr = new ArrayList<>();
-            nthlevel(root,i,arr);
+            int size=q.size();
+            for(int i=0;i<size;i++){ 
+                 TreeNode temp=q.poll();
+                 arr.add(temp.val);
+             if(temp.left!=null) q.add(temp.left);
+             if(temp.right!=null) q.add(temp.right);
+            }
             ans.add(arr);
         }
     return ans;
