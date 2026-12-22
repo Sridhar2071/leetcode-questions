@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sridhar2071/leetcode-questions/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/Sridhar2071/leetcode-questions/tree/master/0066-plus-one) |
+| [0342-power-of-four](https://github.com/Sridhar2071/leetcode-questions/tree/master/0342-power-of-four) |
 | [0415-add-strings](https://github.com/Sridhar2071/leetcode-questions/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/Sridhar2071/leetcode-questions/tree/master/0441-arranging-coins) |
 | [0598-range-addition-ii](https://github.com/Sridhar2071/leetcode-questions/tree/master/0598-range-addition-ii) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/Sridhar2071/leetcode-questions/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Sridhar2071/leetcode-questions/tree/master/0137-single-number-ii) |
 | [0338-counting-bits](https://github.com/Sridhar2071/leetcode-questions/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/Sridhar2071/leetcode-questions/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/Sridhar2071/leetcode-questions/tree/master/0832-flipping-an-image) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/Sridhar2071/leetcode-questions/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Stack
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0024-swap-nodes-in-pairs](https://github.com/Sridhar2071/leetcode-questions/tree/master/0024-swap-nodes-in-pairs) |
 | [0203-remove-linked-list-elements](https://github.com/Sridhar2071/leetcode-questions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Sridhar2071/leetcode-questions/tree/master/0206-reverse-linked-list) |
+| [0342-power-of-four](https://github.com/Sridhar2071/leetcode-questions/tree/master/0342-power-of-four) |
 ## Design
 |  |
 | ------- |
